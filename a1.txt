@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 goodbye
+=======
+goodbye-->modified a1.txt
+>>>>>>> feature-1

@@ -1,2 +1,6 @@
 hyyy
+<<<<<<< HEAD
 helloo
+=======
+hello--> modified in feature-1
+>>>>>>> feature-1
